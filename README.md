@@ -3,7 +3,7 @@
 
 Breve descrizione del programma e del suo scopo.
 
-![Schermata iniziale](screenshots/home.png)
+![Schermata iniziale](screenshots/schermata.png)
 
 ## Funzioni
 
