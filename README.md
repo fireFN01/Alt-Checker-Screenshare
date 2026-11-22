@@ -3,7 +3,7 @@
 
 Breve descrizione del programma e del suo scopo.
 
-![Schermata iniziale](screenshots/schermata.png)
+![Schermata iniziale](screenshot/schermata.png)
 
 ## Funzioni
 
@@ -11,11 +11,11 @@ Descrivi qui le funzioni principali, distinguendo chiaramente la scansione local
 
 <!-- Screenshot 2: schermata dei risultati della scansione locale.
      Salva l'immagine in screenshots/scan-results.png -->
-![Risultati della scansione](screenshots/scan-results.png)
+![Risultati della scansione](screenshot/scan.png)
 
 <!-- Screenshot 3: schermata del controllo ID.
      Salva l'immagine in screenshots/id-check.png -->
-![Controllo ID](screenshots/id-check.png)
+![Controllo ID](screenshot/id.png)
 
 ## Privacy
 
