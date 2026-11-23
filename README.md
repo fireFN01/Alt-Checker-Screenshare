@@ -1,6 +1,7 @@
 # Alt-Checker-Screenshare
 © Developed by fireFN, Alt-Checker is a Utility tool scans files and detect all username. 🔥
 
+🌍 You can choose the language yourself: English, Italian, or Russian.
 To download the tool, you can go [here.](https://github.com/fireFN01/Alt-Checker-Screenshare/releases)
 
 Alt-Checker-Screenshare is a Windows desktop utility with two features: a local Minecraft profile and client scanner, and a hardware-based ID generator.
