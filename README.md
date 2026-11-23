@@ -1,7 +1,7 @@
 # Alt-Checker-Screenshare
 © Developed by fireFN, Alt-Checker is a Utility tool scans files and detect all username. 🔥
 
-To download the tool, you can go ![here.](https://github.com/fireFN01/Alt-Checker-Screenshare/releases)
+To download the tool, you can go [here.](https://github.com/fireFN01/Alt-Checker-Screenshare/releases)
 
 Alt-Checker-Screenshare is a Windows desktop utility with two features: a local Minecraft profile and client scanner, and a hardware-based ID generator.
 
@@ -11,16 +11,14 @@ Alt-Checker-Screenshare is a Windows desktop utility with two features: a local 
 
 Searches local files and folders for Minecraft profile names and identifies supported Minecraft launchers and clients. You can optionally enter a name to highlight matching results, switch between Easy and Advanced views, open a result's location, and copy findings to the clipboard.
 
-<!-- Screenshot 2: schermata dei risultati della scansione locale.
-     Salva l'immagine in screenshots/scan-results.png -->
+
 ![Risultati della scansione](screenshot/scan.png)
 
 ### Hardware ID
 
 Generates an ID using hardware serial information available on the computer. Hardware information can be unavailable or incomplete, in which case the generated ID may be less reliable.
 
-<!-- Screenshot 3: schermata del controllo ID.
-     Salva l'immagine in screenshots/id-check.png -->
+
 ![Controllo ID](screenshot/id.png)
 
 ## Privacy
