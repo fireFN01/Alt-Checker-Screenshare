@@ -10,14 +10,14 @@ Alt-Checker-Screenshare is a Windows desktop utility with two features: a local 
 
 ### Alt Checker and Client Finder
 
-Searches local files and folders for Minecraft profile names and identifies supported Minecraft launchers and clients. You can optionally enter a name to highlight matching results, switch between Easy and Advanced views, open a result's location, and copy findings to the clipboard.
+Searches local files and folders for Minecraft profile names and Discord usernames found in local Discord caches, and identifies supported Minecraft launchers and clients. A separate Journal button shows retained USN Journal records for launcher log files (such as `latest.log` and rotated `.log.gz` files), with the recorded deletion time and journal status; these records stay out of the regular Alt results. A local baseline lets later scans report when the journal ID changes or older records have expired. A detected reset is bounded by the previous and current scan times; the exact reset time cannot be recovered. The journal cannot reveal deletions outside its retained history, and unsupported or inaccessible volumes are reported in the Journal view. You can optionally enter a name to highlight matching results, switch between Easy and Advanced views, open a result's location, and copy findings to the clipboard.
 
 
 ![Risultati della scansione](screenshot/scan.png)
 
 ### Hardware ID
 
-Generates an ID using hardware serial information available on the computer. Hardware information can be unavailable or incomplete, in which case the generated ID may be less reliable.
+Reads available CPU, motherboard, BIOS, and disk serial values locally and hashes them to generate an ID. You can enter a nickname and copy it together with the ID. Some hardware may not provide readable serial values, which can make the generated ID less reliable.
 
 
 ![Controllo ID](screenshot/id.png)
